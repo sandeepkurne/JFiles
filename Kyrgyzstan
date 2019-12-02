@@ -1,0 +1,63 @@
+{
+	"stations": [{
+		"stationName": "Auto Radio Kz",
+		"stationLocation": "Auto Radio Kz - Bishkek",
+		"stationURL": "http://ne.fm/mp3/avtoradiokz"
+	}, {
+		"stationName": "Город FM — Шансон",
+		"stationLocation": "City FM Chanson - Bishkek",
+		"stationURL": "http://77.220.204.36:8011/stream"
+	}, {
+		"stationName": "Город FM — Love Hits",
+		"stationLocation": "City FM Love Hits - Bishkek",
+		"stationURL": "http://77.220.204.36:8024/stream"
+	}, {
+		"stationName": "/Достук FM",
+		"stationLocation": "Dostuk FM - Bishkek",
+		"stationURL": "http://212.112.96.232:8082"
+	}, {
+		"stationName": "ХИТ FM",
+		"stationLocation": "Hit FM - Bishkek",
+		"stationURL": "http://77.235.11.2:8000/hitfm"
+	}, {
+		"stationName": "iRadio - Territory",
+		"stationLocation": "iRadio Territory - Bishkek",
+		"stationURL": "http://stream1.obs.kg:8000/territory"
+	}, {
+		"stationName": "Manas FM",
+		"stationLocation": "Manas FM - Bishkek",
+		"stationURL": "http://live.mediamanas.kg:8000/online"
+	}, {
+		"stationName": "Марал Радиосу",
+		"stationLocation": "Maral Radiosu - Bishkek",
+		"stationURL": "http://212.112.103.152:8000/;stream.nsv"
+	}, {
+		"stationName": "Радио MegaMix",
+		"stationLocation": "Radio MegaMix - Bishkek",
+		"stationURL": "http://77.220.204.36:8019/stream"
+	}, {
+		"stationName": "Радио МИР",
+		"stationLocation": "Radio Mir - Bishkek",
+		"stationURL": "http://icecast.mirtv.cdnvideo.ru:8000/radio_mir128"
+	}, {
+		"stationName": "Радио OK",
+		"stationLocation": "Radio OK - Bishkek",
+		"stationURL": "http://stream.okradio.kg:8000/mp3-hq"
+	}, {
+		"stationName": "Радио Sputnik",
+		"stationLocation": "Radio Sputnik - Bishkek",
+		"stationURL": "http://icecast-ruvr.cdnvideo.ru/rian.voicekgz"
+	}, {
+		"stationName": "Ретро FM",
+		"stationLocation": "Retro FM - Bishkek",
+		"stationURL": "http://ne.fm/mp3/retro"
+	}, {
+		"stationName": "Жұлдыз FM",
+		"stationLocation": "Star FM - Bishkek",
+		"stationURL": "http://ne.fm/mp3/zhulduzfm"
+	}, {
+		"stationName": "Tumar.FM",
+		"stationLocation": "Tumar FM - Bishkek",
+		"stationURL": "http://live.tumar.fm:8000/online"
+	}]
+}
