@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "country": "Tajikistan",
+  "updatedAt": "2026-12-31",
+  "stations": [
+    {
+      "id": "asia-plus",
+      "name": "Радио Азия Плюс",
+      "streamUrl": "https://eu.asiaplusradio.tj:8443/ap",
+      "city": "Dushanbe",
+      "genre": "Hits",
+      "language": "Tajik / Russian",
+      "bitrate": 128,
+      "featured": true
+    },
+    {
+      "id": "radioi-ozodi",
+      "name": "Radioi Ozodi (Радиои Озодӣ)",
+      "streamUrl": "https://stream.radiojar.com/mn1ukbapn3quv",
+      "city": "Prague / Dushanbe",
+      "genre": "News",
+      "language": "Tajik",
+      "bitrate": 64,
+      "featured": true
+    },
+    {
+      "id": "love-radio-tj",
+      "name": "Love Radio Tajikistan",
+      "streamUrl": "https://c22.radioboss.fm:18077/stream",
+      "city": "Dushanbe",
+      "genre": "Pop",
+      "language": "Tajik / Russian",
+      "bitrate": 128,
+      "featured": true
+    },
+    {
+      "id": "kand-fm",
+      "name": "Kand FM",
+      "streamUrl": "https://myradio24.org/tamish",
+      "city": "Kanibadam",
+      "genre": "Music",
+      "language": "Tajik",
+      "bitrate": 217
+    },
+    {
+      "id": "tiroz-radio",
+      "name": "Радио «Тироз»",
+      "streamUrl": "https://eu1.fastcast4u.com/proxy/khusrav/stream",
+      "city": "Khujand",
+      "genre": "Local",
+      "language": "Tajik",
+      "bitrate": 96
+    },
+    {
+      "id": "diyor-radio",
+      "name": "Радио «Диёр»",
+      "streamUrl": "https://c16.radioboss.fm:18234/stream",
+      "city": "Dushanbe",
+      "genre": "Music",
+      "language": "Tajik",
+      "bitrate": 64
+    }
+  ]
+}
