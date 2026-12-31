@@ -10,7 +10,6 @@
       "city": "Dushanbe",
       "genre": "Hits",
       "language": "Tajik / Russian",
-      "bitrate": 128,
       "featured": true
     },
     {
@@ -20,7 +19,6 @@
       "city": "Prague / Dushanbe",
       "genre": "News",
       "language": "Tajik",
-      "bitrate": 64,
       "featured": true
     },
     {
@@ -30,7 +28,6 @@
       "city": "Dushanbe",
       "genre": "Pop",
       "language": "Tajik / Russian",
-      "bitrate": 128,
       "featured": true
     },
     {
@@ -39,8 +36,7 @@
       "streamUrl": "https://myradio24.org/tamish",
       "city": "Kanibadam",
       "genre": "Music",
-      "language": "Tajik",
-      "bitrate": 217
+      "language": "Tajik"
     },
     {
       "id": "tiroz-radio",
@@ -48,8 +44,7 @@
       "streamUrl": "https://eu1.fastcast4u.com/proxy/khusrav/stream",
       "city": "Khujand",
       "genre": "Local",
-      "language": "Tajik",
-      "bitrate": 96
+      "language": "Tajik"
     },
     {
       "id": "diyor-radio",
@@ -57,8 +52,7 @@
       "streamUrl": "https://c16.radioboss.fm:18234/stream",
       "city": "Dushanbe",
       "genre": "Music",
-      "language": "Tajik",
-      "bitrate": 64
+      "language": "Tajik"
     }
   ]
 }
