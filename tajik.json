@@ -4,22 +4,12 @@
   "updatedAt": "2026-12-31",
   "stations": [
     {
-      "id": "asia-plus",
-      "name": "Радио Азия Плюс",
-      "streamUrl": "https://eu.asiaplusradio.tj:8443/ap",
-      "city": "Dushanbe",
-      "genre": "Hits",
-      "language": "Tajik / Russian",
-      "featured": true
-    },
-    {
-      "id": "radioi-ozodi",
-      "name": "Radioi Ozodi (Радиои Озодӣ)",
-      "streamUrl": "https://stream.radiojar.com/mn1ukbapn3quv",
-      "city": "Prague / Dushanbe",
-      "genre": "News",
-      "language": "Tajik",
-      "featured": true
+      "id": "kand-fm",
+      "name": "Kand FM",
+      "streamUrl": "https://myradio24.org/tamish",
+      "city": "Kanibadam",
+      "genre": "Music",
+      "language": "Tajik"
     },
     {
       "id": "love-radio-tj",
@@ -31,10 +21,36 @@
       "featured": true
     },
     {
-      "id": "kand-fm",
-      "name": "Kand FM",
-      "streamUrl": "https://myradio24.org/tamish",
-      "city": "Kanibadam",
+      "id": "radio-farda",
+      "name": "Radio Farda",
+      "streamUrl": "https://stream.radiojar.com/cp13r2cpn3quv",
+      "city": "International",
+      "genre": "Hits",
+      "language": "Persian / Tajik"
+    },
+    {
+      "id": "radioi-ozodi",
+      "name": "Radioi Ozodi (Радиои Озодӣ)",
+      "streamUrl": "https://stream.radiojar.com/mn1ukbapn3quv",
+      "city": "Prague / Dushanbe",
+      "genre": "News",
+      "language": "Tajik",
+      "featured": true
+    },
+    {
+      "id": "asia-plus",
+      "name": "Радио Азия Плюс",
+      "streamUrl": "https://eu.asiaplusradio.tj:8443/ap",
+      "city": "Dushanbe",
+      "genre": "Hits",
+      "language": "Tajik / Russian",
+      "featured": true
+    },
+    {
+      "id": "diyor-radio",
+      "name": "Радио «Диёр»",
+      "streamUrl": "https://c16.radioboss.fm:18234/stream",
+      "city": "Dushanbe",
       "genre": "Music",
       "language": "Tajik"
     },
@@ -44,22 +60,6 @@
       "streamUrl": "https://eu1.fastcast4u.com/proxy/khusrav/stream",
       "city": "Khujand",
       "genre": "Local",
-      "language": "Tajik"
-    },
-    {
-      "id": "radio-farda",
-      "name": "Radio Farda",
-      "streamUrl": "https://stream.radiojar.com/cp13r2cpn3quv",
-      "city": "International",
-      "genre": "Hits",
-      "language": "Persian / Tajik"
-    },
-    {
-      "id": "diyor-radio",
-      "name": "Радио «Диёр»",
-      "streamUrl": "https://c16.radioboss.fm:18234/stream",
-      "city": "Dushanbe",
-      "genre": "Music",
       "language": "Tajik"
     }
   ]
