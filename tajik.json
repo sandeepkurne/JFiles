@@ -47,6 +47,14 @@
       "language": "Tajik"
     },
     {
+      "id": "radio-farda",
+      "name": "Radio Farda",
+      "streamUrl": "https://stream.radiojar.com/cp13r2cpn3quv",
+      "city": "International",
+      "genre": "Hits",
+      "language": "Persian / Tajik"
+    },
+    {
       "id": "diyor-radio",
       "name": "Радио «Диёр»",
       "streamUrl": "https://c16.radioboss.fm:18234/stream",
