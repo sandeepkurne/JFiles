@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "country": "Kannada",
+  "updatedAt": "2027-01-01",
+  "stations": [
+    {
+      "id": "air-fm-rainbow-bengaluru",
+      "name": "AIR FM Rainbow Bengaluru",
+      "streamUrl": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio031/playlist.m3u8",
+      "city": "Bengaluru",
+      "genre": "Hits",
+      "language": "Kannada",
+      "featured": true
+    },
+    {
+      "id": "air-fm-rainbow-kannada",
+      "name": "AIR FM Rainbow Kannada",
+      "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio027/hlspbaudio027_Auto.m3u8",
+      "city": "Bengaluru",
+      "genre": "Hits",
+      "language": "Kannada"
+    },
+    {
+      "id": "air-mysuru",
+      "name": "AIR Mysuru",
+      "streamUrl": "https://radio.wavespb.com/live/9d18e57ddfb1d4b4/9d18e57ddfb1d4b4.m3u8",
+      "fallbackUrl": "https://d1cvqgmbcpg5yn.cloudfront.net/9d18e57ddfb1d4b4/9d18e57ddfb1d4b4.m3u8",
+      "city": "Mysuru",
+      "genre": "Local",
+      "language": "Kannada"
+    },
+    {
+      "id": "akashvani-bhadravati",
+      "name": "Akashvani Bhadravati",
+      "streamUrl": "https://radio.wavespb.com/live/ad5b1f0e1fd2e000/ad5b1f0e1fd2e000.m3u8",
+      "city": "Bhadravati",
+      "genre": "Local",
+      "language": "Kannada"
+    },
+    {
+      "id": "akashvani-bijapur",
+      "name": "Akashvani Bijapur",
+      "streamUrl": "https://radio.wavespb.com/live/8a8894314ac7be31/8a8894314ac7be31.m3u8",
+      "city": "Vijayapura",
+      "genre": "Local",
+      "language": "Kannada"
+    },
+    {
+      "id": "akashvani-chitradurga",
+      "name": "Akashvani Chitradurga",
+      "streamUrl": "https://radio.wavespb.com/live/c0b739e6443d99be/c0b739e6443d99be.m3u8",
+      "city": "Chitradurga",
+      "genre": "Local",
+      "language": "Kannada"
+    },
+    {
+      "id": "akashvani-dharwad",
+      "name": "Akashvani Dharwad",
+      "streamUrl": "https://radio.wavespb.com/live/449dcf0b33491e65/449dcf0b33491e65.m3u8",
+      "city": "Dharwad",
+      "genre": "News",
+      "language": "Kannada"
+    },
+    {
+      "id": "akashvani-hospet",
+      "name": "Akashvani Hospet",
+      "streamUrl": "https://radio.wavespb.com/live/113d144f4ecf1dd5/113d144f4ecf1dd5.m3u8",
+      "city": "Hosapete",
+      "genre": "Local",
+      "language": "Kannada"
+    },
+    {
+      "id": "akashvani-karnataka",
+      "name": "Akashvani Karnataka",
+      "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio030/hlspbaudio030_Auto.m3u8",
+      "city": "Bengaluru",
+      "genre": "News",
+      "language": "Kannada",
+      "featured": true
+    },
+    {
+      "id": "akashvani-karwar",
+      "name": "Akashvani Karwar",
+      "streamUrl": "https://radio.wavespb.com/live/723ab703b250900f/723ab703b250900f.m3u8",
+      "city": "Karwar",
+      "genre": "Local",
+      "language": "Kannada"
+    },
+    {
+      "id": "akashvani-madikeri",
+      "name": "Akashvani Madikeri",
+      "streamUrl": "https://radio.wavespb.com/live/5f58506ab7d090ec/5f58506ab7d090ec.m3u8",
+      "city": "Madikeri",
+      "genre": "Local",
+      "language": "Kannada"
+    },
+    {
+      "id": "akashvani-mangalore",
+      "name": "Akashvani Mangalore",
+      "streamUrl": "https://radio.wavespb.com/live/3c522579906d4dcb/3c522579906d4dcb.m3u8",
+      "city": "Mangaluru",
+      "genre": "Local",
+      "language": "Kannada"
+    },
+    {
+      "id": "akashvani-raichur",
+      "name": "Akashvani Raichur",
+      "streamUrl": "https://radio.wavespb.com/live/e39bab8a1a843e9e/e39bab8a1a843e9e.m3u8",
+      "city": "Raichur",
+      "genre": "Local",
+      "language": "Kannada"
+    },
+    {
+      "id": "amruthavarshini-fm",
+      "name": "Amruthavarshini FM",
+      "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio028/hlspbaudio028_Auto.m3u8",
+      "city": "Bengaluru",
+      "genre": "Music",
+      "language": "Kannada"
+    },
+    {
+      "id": "anbu-fm-kannada",
+      "name": "Anbu FM Kannada",
+      "streamUrl": "https://stream.zeno.fm/45f9c2byfy8uv",
+      "city": "Bengaluru",
+      "genre": "Music",
+      "language": "Kannada"
+    },
+    {
+      "id": "janadhwani-kannada",
+      "name": "Janadhwani Kannada",
+      "streamUrl": "https://d3n2o48cmfppr2.cloudfront.net/svymradio.m3u8",
+      "city": "Mysuru",
+      "genre": "Local",
+      "language": "Kannada"
+    },
+    {
+      "id": "kannada-hits",
+      "name": "Kannada Hits",
+      "streamUrl": "https://stream.zeno.fm/68snnbug8rhvv",
+      "city": "Bengaluru",
+      "genre": "Hits",
+      "language": "Kannada",
+      "featured": true
+    },
+    {
+      "id": "mangalore-konkans-kannada-hymns",
+      "name": "Mangalore Konkans Kannada Hymns",
+      "streamUrl": "https://mangalorekonkansfm.com/kannada",
+      "city": "Mangaluru",
+      "genre": "Music",
+      "language": "Kannada"
+    },
+    {
+      "id": "namm-radio",
+      "name": "Namm Radio",
+      "streamUrl": "https://stream.zeno.fm/6quh1pfnt1duv",
+      "fallbackUrl": "https://stream.zenolive.com/bbs8prb015quv",
+      "city": "Bengaluru",
+      "genre": "Pop",
+      "language": "Kannada",
+      "featured": true
+    },
+    {
+      "id": "namm-radio-gulf",
+      "name": "Namm Radio Gulf",
+      "streamUrl": "https://stream.zeno.fm/kgw2tp5p1y5tv",
+      "city": "Dubai / Bengaluru",
+      "genre": "Pop",
+      "language": "Kannada"
+    },
+    {
+      "id": "namm-radio-us",
+      "name": "Namm Radio US",
+      "streamUrl": "https://stream.zeno.fm/kc4wg3ent1duv",
+      "city": "USA / Bengaluru",
+      "genre": "Pop",
+      "language": "Kannada"
+    },
+    {
+      "id": "raagam-classical",
+      "name": "Raagam Classical",
+      "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudioragam/hlspbaudioragam_Auto.m3u8",
+      "city": "Bengaluru",
+      "genre": "Music",
+      "language": "Kannada"
+    },
+    {
+      "id": "radio-amr-kannada",
+      "name": "Radio AMR Kannada",
+      "streamUrl": "https://stream.zeno.fm/7g8axtgtsg0uv",
+      "fallbackUrl": "https://stream.zenolive.com/7g8axtgtsg0uv",
+      "city": "Bengaluru",
+      "genre": "Hits",
+      "language": "Kannada",
+      "featured": true
+    },
+    {
+      "id": "radio-girmit",
+      "name": "Radio Girmit",
+      "streamUrl": "https://stream.radiojar.com/g6dgm6m6p3hvv",
+      "city": "Bengaluru",
+      "genre": "Pop",
+      "language": "Kannada"
+    },
+    {
+      "id": "sakkath-radio",
+      "name": "Sakkath Radio",
+      "streamUrl": "https://stream.zeno.fm/fcsk9ryerd0uv",
+      "city": "Bengaluru",
+      "genre": "Hits",
+      "language": "Kannada"
+    },
+    {
+      "id": "shaiva-lahari",
+      "name": "Shaiva Lahari",
+      "streamUrl": "https://radio.shaivam.org/listen/shaiva-lahari/radio.mp3",
+      "city": "Karnataka",
+      "genre": "Music",
+      "language": "Kannada"
+    },
+    {
+      "id": "vividh-bharati-kannada",
+      "name": "Vividh Bharati Kannada",
+      "streamUrl": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio026/hlspbaudio026_Auto.m3u8",
+      "city": "Bengaluru",
+      "genre": "Hits",
+      "language": "Kannada",
+      "featured": true
+    }
+  ]
+}
